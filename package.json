@@ -1,6 +1,7 @@
 {
 	"name": "emdash-plugin-maintenance-mode",
 	"version": "0.1.0",
+	"license": "MIT",
 	"private": true,
 	"type": "module",
 	"description": "Show a maintenance notice to visitors who are not logged in.",

@@ -33,3 +33,7 @@ If you already have middleware, combine them with `sequence()` from `astro:middl
 ## Use
 
 Open **Maintenance Mode** in the admin, set the logo, title and message, and switch it on. Visitors get a 503 response with `Retry-After`; signed-in users see the site as normal.
+
+## License
+
+[MIT](LICENSE)
