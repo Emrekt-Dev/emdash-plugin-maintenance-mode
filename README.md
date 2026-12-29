@@ -2,6 +2,8 @@
 
 A plugin for [EmDash CMS](https://emdashcms.com). Show a maintenance notice to visitors who are not logged in.
 
+Using a coding agent to build your site? Point it at [AGENTS.md](AGENTS.md) (in your project: `node_modules/emdash-plugin-maintenance-mode/AGENTS.md`) for setup instructions.
+
 ## Install
 
 These are native EmDash plugins: you add them to your site's code.
